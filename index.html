@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#b99be8">
 <title>Einhorn Glitzerstern – Abenteuerwelt</title>
 <style>
-:root{--ink:#493d68;--lav:#a48add;--pink:#f5b5d8;--cream:#fffaf0;--mint:#bce8d7;--shadow:0 7px 22px #51416c2b}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#1f2033;font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:var(--ink);touch-action:manipulation}button{font:inherit;touch-action:manipulation;cursor:pointer}#viewport{position:absolute;width:min(100vw,177.7778vh);height:min(100vh,56.25vw);left:50%;top:50%;transform:translate(-50%,-50%);overflow:hidden;background:#b9e3f5;box-shadow:0 0 0 1px #ffffff22}#stage{position:absolute;inset:0;width:100%;height:100%}canvas{width:100%;height:100%;display:block}.hud{position:absolute;z-index:5;top:2%;left:2%;right:2%;display:flex;justify-content:space-between;align-items:center;pointer-events:none}.hud button,.hud .counter{pointer-events:auto;border:2px solid #fff;background:#fffaf0ed;color:#66558b;border-radius:999px;padding:.65em 1em;font-size:clamp(10px,1.3vw,17px);font-weight:900;box-shadow:var(--shadow)}.hud-right{display:flex;gap:.6em;align-items:center}.counter{color:#8b6a21!important}.panel{position:absolute;z-index:4;left:2%;right:2%;bottom:2%;display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:1.1%;height:24%;min-height:110px}.pane{background:#fffaf0f2;border:2px solid #fff;border-radius:20px;padding:1.1% 1.4%;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.pane h2{margin:0 0 .35em;font-size:clamp(10px,1.2vw,15px);letter-spacing:.07em;text-transform:uppercase;color:#987dc8}.pane p{margin:0;font-size:clamp(12px,1.55vw,20px);line-height:1.18;font-weight:650}.task-art{font-size:clamp(19px,3vw,39px);line-height:1.25;max-width:100%;overflow-wrap:anywhere}.answers{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.45em;width:100%;margin-top:.45em}.answer{border:0;border-radius:13px;background:#eadcf7;box-shadow:inset 0 -4px #d1bce9;color:#51436f;min-width:2.4em;min-height:2.15em;padding:.35em .7em;font-size:clamp(14px,1.9vw,24px);font-weight:950}.answer:disabled{opacity:.7}.answer.good{background:#c9efdf;box-shadow:inset 0 -4px #9fd2bd}.action{border:0;border-radius:14px;background:#9c83d5;box-shadow:inset 0 -4px #7f68b8;color:white;padding:.65em 1em;font-size:clamp(12px,1.5vw,19px);font-weight:900;margin:.18em;max-width:100%}.action.alt{background:#f3d9ec;box-shadow:inset 0 -4px #dfbdd5;color:#57466f}.feedback{min-height:1.2em;margin-top:.25em;font-size:clamp(10px,1.1vw,14px);font-weight:900;color:#4f9879}.feedback.wrong{color:#d83d58}.map-layer{position:absolute;inset:0;z-index:3;pointer-events:none;transform:scale(1.14);transform-origin:50% 50%}.map-place{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);min-width:112px;max-width:190px;min-height:42px;padding:.45em .9em;border:2px solid rgba(255,255,255,.96);border-radius:999px;background:linear-gradient(180deg,rgba(255,250,239,.96),rgba(239,222,255,.92));box-shadow:0 4px 0 rgba(112,77,145,.24),0 8px 20px rgba(49,31,76,.28);color:#594274;font-size:clamp(11px,1.35vw,17px);font-weight:950;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;text-shadow:0 1px 0 #fff}.map-place .emoji{font-size:clamp(17px,2vw,25px)}.map-place:active{transform:translate(-50%,-50%) scale(.95);filter:brightness(1.05)}.scene-exit{position:absolute;z-index:6;right:1.5%;top:46%;border:3px solid white;border-radius:999px;background:#fffaf0ed;color:#66558b;box-shadow:var(--shadow);padding:.8em 1em;font-size:clamp(12px,1.4vw,18px);font-weight:950}.scene-exit:active{transform:scale(.96)}.toast{position:absolute;z-index:7;top:13%;left:50%;transform:translateX(-50%);background:#fffaf0ed;border:2px solid white;border-radius:16px;padding:.6em 1em;box-shadow:var(--shadow);font-size:clamp(12px,1.3vw,17px);font-weight:900;display:none;max-width:80%;text-align:center}.dev{position:absolute;z-index:8;right:1%;top:11%;display:none;background:#fffaf0ed;border:2px solid white;border-radius:14px;padding:8px;max-width:220px}.dev.open{display:block}.dev button{margin:3px;border:0;border-radius:8px;padding:7px;background:#e8ddf5;color:#51436f;font-weight:800}.hidden{display:none!important}
+:root{--ink:#493d68;--lav:#a48add;--pink:#f5b5d8;--cream:#fffaf0;--mint:#bce8d7;--shadow:0 7px 22px #51416c2b}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#1f2033;font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:var(--ink);touch-action:manipulation}button{font:inherit;touch-action:manipulation;cursor:pointer}#viewport{position:absolute;width:min(100vw,177.7778vh);height:min(100vh,56.25vw);left:50%;top:50%;transform:translate(-50%,-50%);overflow:hidden;background:#b9e3f5;box-shadow:0 0 0 1px #ffffff22}#stage{position:absolute;inset:0;width:100%;height:100%}canvas{width:100%;height:100%;display:block}.hud{position:absolute;z-index:5;top:2%;left:2%;right:2%;display:flex;justify-content:space-between;align-items:center;pointer-events:none}.hud button,.hud .counter{pointer-events:auto;border:2px solid #fff;background:#fffaf0ed;color:#66558b;border-radius:999px;padding:.65em 1em;font-size:clamp(10px,1.3vw,17px);font-weight:900;box-shadow:var(--shadow)}.hud-right{display:flex;gap:.6em;align-items:center}.counter{color:#8b6a21!important}.panel{position:absolute;z-index:4;left:2%;right:2%;bottom:2%;display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:1.1%;height:24%;min-height:110px}.pane{background:#fffaf0f2;border:2px solid #fff;border-radius:20px;padding:1.1% 1.4%;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center}.pane h2{margin:0 0 .35em;font-size:clamp(10px,1.2vw,15px);letter-spacing:.07em;text-transform:uppercase;color:#987dc8}.pane p{margin:0;font-size:clamp(12px,1.55vw,20px);line-height:1.18;font-weight:650}.task-art{font-size:clamp(19px,3vw,39px);line-height:1.25;max-width:100%;overflow-wrap:anywhere}.answers{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.45em;width:100%;margin-top:.45em}.answer{border:0;border-radius:13px;background:#eadcf7;box-shadow:inset 0 -4px #d1bce9;color:#51436f;min-width:2.4em;min-height:2.15em;padding:.35em .7em;font-size:clamp(14px,1.9vw,24px);font-weight:950}.answer:disabled{opacity:.7}.answer.good{background:#c9efdf;box-shadow:inset 0 -4px #9fd2bd}.action{border:0;border-radius:14px;background:#9c83d5;box-shadow:inset 0 -4px #7f68b8;color:white;padding:.65em 1em;font-size:clamp(12px,1.5vw,19px);font-weight:900;margin:.18em;max-width:100%}.action.alt{background:#f3d9ec;box-shadow:inset 0 -4px #dfbdd5;color:#57466f}.feedback{min-height:1.2em;margin-top:.25em;font-size:clamp(10px,1.1vw,14px);font-weight:900;color:#4f9879}.feedback.wrong{color:#d83d58}.map-layer{position:absolute;inset:0;z-index:3;pointer-events:none}.map-place{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);min-width:112px;max-width:190px;min-height:42px;padding:.45em .9em;border:2px solid rgba(255,255,255,.96);border-radius:999px;background:linear-gradient(180deg,rgba(255,250,239,.96),rgba(239,222,255,.92));box-shadow:0 4px 0 rgba(112,77,145,.24),0 8px 20px rgba(49,31,76,.28);color:#594274;font-size:clamp(11px,1.35vw,17px);font-weight:950;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;text-shadow:0 1px 0 #fff}.map-place .emoji{font-size:clamp(17px,2vw,25px)}.map-place:active{transform:translate(-50%,-50%) scale(.95);filter:brightness(1.05)}.scene-exit{position:absolute;z-index:6;right:1.5%;top:46%;border:3px solid white;border-radius:999px;background:#fffaf0ed;color:#66558b;box-shadow:var(--shadow);padding:.8em 1em;font-size:clamp(12px,1.4vw,18px);font-weight:950}.scene-exit:active{transform:scale(.96)}.toast{position:absolute;z-index:7;top:13%;left:50%;transform:translateX(-50%);background:#fffaf0ed;border:2px solid white;border-radius:16px;padding:.6em 1em;box-shadow:var(--shadow);font-size:clamp(12px,1.3vw,17px);font-weight:900;display:none;max-width:80%;text-align:center}.dev{position:absolute;z-index:8;right:1%;top:11%;display:none;background:#fffaf0ed;border:2px solid white;border-radius:14px;padding:8px;max-width:220px}.dev.open{display:block}.dev button{margin:3px;border:0;border-radius:8px;padding:7px;background:#e8ddf5;color:#51436f;font-weight:800}.hidden{display:none!important}
 @media(max-aspect-ratio:4/3){.panel{height:28%;grid-template-columns:.9fr 1.1fr 1fr;bottom:1.5%}.pane{padding:1%}.map-place{width:14%;min-width:55px;min-height:50px}.hud{top:1.5%}}
 </style></head>
 <body><main id="viewport"><canvas id="stage" width="1920" height="1080"></canvas>
@@ -16,16 +16,65 @@
 </main>
 <script>
 (()=>{'use strict';
-const canvas=document.getElementById('stage'),ctx=canvas.getContext('2d'),$=id=>document.getElementById(id);let screen='scene',place='tree',step='welcome',taskIndex=0,stars=Number(localStorage.getItem('eg_stars')||0),ponyX=960,walkTo=null,walkStart=0,walkEnd=0,walkFrom=960,walkAction=null,particles=[],last=0,musicOn=false,audio=null,devTap=0;
+const canvas=document.getElementById('stage'),ctx=canvas.getContext('2d'),$=id=>document.getElementById(id);let screen='scene',place='tree',step='welcome',taskIndex=0,stars=Number(localStorage.getItem('eg_stars')||0),ponyX=960,walkTo=null,walkStart=0,walkEnd=0,walkFrom=960,walkAction=null,particles=[],last=0,musicOn=false,audio=null,devTap=0,taskPlace='school',rewarded=JSON.parse(localStorage.getItem('eg_rewards')||'{}');
 $('stars').textContent=stars;
 const places=[
-{id:'tree',name:'Baumhaus',emoji:'🏡',x:10,y:12,color:'#f2c5a5'}, {id:'castle',name:'Schloss',emoji:'🏰',x:35,y:9,color:'#dfb4e8'}, {id:'mountains',name:'Berge',emoji:'🏔️',x:65,y:9,color:'#c9e6f5'}, {id:'cloud',name:'Bibis Wolkenhaus',emoji:'☁️',x:90,y:23,color:'#d7d1f4'}, {id:'school',name:'Schule',emoji:'🏫',x:9,y:42,color:'#f4d8a2'}, {id:'shop',name:'Laden',emoji:'🏪',x:91,y:42,color:'#f5d69c'}, {id:'dragon',name:'Drachenhöhle',emoji:'🐉',x:88,y:64,color:'#b7d8b2'}, {id:'beach',name:'Strand',emoji:'🏖️',x:10,y:78,color:'#a8dcec'}, {id:'boat',name:'Fufus Bootshaus',emoji:'🚤',x:90,y:78,color:'#b9e1d7'}, {id:'coral',name:'Korallenriff',emoji:'🪸',x:50,y:90,color:'#a8dcec'}];
-const tasks=[['🍎','Äpfel'],['🌼','Blumen'],['⭐','Sterne'],['🦋','Schmetterlinge'],['🍓','Erdbeeren'],['🐚','Muscheln'],['💜','Herzen'],['🍐','Birnen'],['🐞','Marienkäfer'],['🌟','Zaubersterne']];
+{id:'tree',name:'Baumhaus',emoji:'🏡',x:13,y:17,color:'#f2c5a5'}, {id:'castle',name:'Schloss',emoji:'🏰',x:48,y:13,color:'#dfb4e8'}, {id:'mountains',name:'Berge',emoji:'🏔️',x:69,y:13,color:'#c9e6f5'}, {id:'cloud',name:'Wolkenhaus',emoji:'☁️',x:88,y:19,color:'#d7d1f4'}, {id:'school',name:'Schule',emoji:'🏫',x:27,y:39,color:'#f4d8a2'}, {id:'shop',name:'Laden',emoji:'🏪',x:65,y:37,color:'#f5d69c'}, {id:'dragon',name:'Drachenhöhle',emoji:'🐉',x:88,y:40,color:'#b7d8b2'}, {id:'beach',name:'Strand',emoji:'🏖️',x:13,y:57,color:'#a8dcec'}, {id:'boat',name:'Bootshaus',emoji:'🚤',x:81,y:56,color:'#b9e1d7'}, {id:'coral',name:'Korallenriff',emoji:'🪸',x:50,y:87,color:'#a8dcec'}];
+const taskSets={
+school:{title:'Äpfel zählen',prize:'🪑',prizeName:'Schreibtisch',items:[
+{art:'🍎 🍎 🍎',q:'Wie viele Äpfel siehst du?',opts:[2,3,4],a:3},
+{art:'🍎 🍎 🍎 🍎 🍎',q:'Wie viele Äpfel siehst du?',opts:[4,5,6],a:5},
+{art:'🍎 🍎',q:'Wie viele Äpfel siehst du?',opts:[1,2,3],a:2},
+{art:'🍎 🍎 🍎 🍎',q:'Wie viele Äpfel siehst du?',opts:[3,4,5],a:4}]},
+shop:{title:'Addieren bis 10',prize:'📚',prizeName:'Bücherregal',items:[
+{art:'2 + 3 = ?',q:'Wie viel ist zwei plus drei?',opts:[4,5,6],a:5},
+{art:'4 + 2 = ?',q:'Wie viel ist vier plus zwei?',opts:[5,6,7],a:6},
+{art:'5 + 5 = ?',q:'Wie viel ist fünf plus fünf?',opts:[9,10,8],a:10},
+{art:'3 + 4 = ?',q:'Wie viel ist drei plus vier?',opts:[6,7,8],a:7}]},
+beach:{title:'Zahlenreihe',prize:'🐠',prizeName:'Aquarium',items:[
+{art:'1 · 2 · ? · 4',q:'Welche Zahl gehört in die Lücke?',opts:[2,3,5],a:3},
+{art:'2 · 3 · 4 · ?',q:'Welche Zahl kommt als Nächstes?',opts:[5,6,7],a:5},
+{art:'5 · ? · 7 · 8',q:'Welche Zahl fehlt?',opts:[4,6,9],a:6},
+{art:'6 · 7 · ? · 9',q:'Welche Zahl fehlt?',opts:[8,9,10],a:8}]},
+mountains:{title:'Die höchste Zahl',prize:'🔥',prizeName:'Kamin',items:[
+{art:'3 · 8 · 5',q:'Welche Zahl ist am höchsten?',opts:[3,5,8],a:8},
+{art:'2 · 6 · 4',q:'Welche Zahl ist am höchsten?',opts:[2,4,6],a:6},
+{art:'9 · 7 · 5',q:'Welche Zahl ist am höchsten?',opts:[5,7,9],a:9},
+{art:'4 · 8 · 6',q:'Welche Zahl ist am höchsten?',opts:[4,6,8],a:8}]},
+coral:{title:'Die kleinste Zahl',prize:'🐚',prizeName:'Muscheldekoration',items:[
+{art:'7 · 2 · 5',q:'Welche Zahl ist am kleinsten?',opts:[2,5,7],a:2},
+{art:'4 · 1 · 6',q:'Welche Zahl ist am kleinsten?',opts:[1,4,6],a:1},
+{art:'8 · 3 · 9',q:'Welche Zahl ist am kleinsten?',opts:[3,8,9],a:3},
+{art:'5 · 2 · 7',q:'Welche Zahl ist am kleinsten?',opts:[2,5,7],a:2}]},
+boat:{title:'Welche Zahl ist falsch?',prize:'🪑',prizeName:'Schaukelstuhl',items:[
+{art:'1 · 2 · 6 · 4',q:'Welche Zahl passt nicht in die Zahlenreihe?',opts:[1,2,6,4],a:6},
+{art:'3 · 8 · 5 · 6',q:'Welche Zahl passt nicht in die Zahlenreihe?',opts:[3,8,5,6],a:8},
+{art:'7 · 8 · 4 · 10',q:'Welche Zahl passt nicht in die Zahlenreihe?',opts:[7,8,4,10],a:4},
+{art:'6 · 3 · 8 · 9',q:'Welche Zahl passt nicht in die Zahlenreihe?',opts:[6,3,8,9],a:3}]},
+dragon:{title:'Zahlenreihe 1 bis 10',prize:'🧰',prizeName:'Schatztruhe',items:[
+{art:'1 · ? · 3 · 4',q:'Welche Zahl fehlt in der Reihe?',opts:[2,3,5],a:2},
+{art:'3 · 4 · ? · 6',q:'Welche Zahl fehlt in der Reihe?',opts:[5,6,7],a:5},
+{art:'6 · 7 · ? · 9',q:'Welche Zahl fehlt in der Reihe?',opts:[7,8,10],a:8},
+{art:'7 · ? · 9 · 10',q:'Welche Zahl fehlt in der Reihe?',opts:[6,8,9],a:8}]},
+cloud:{title:'Addieren bis 20',prize:'🛏️',prizeName:'Wolkenbett',items:[
+{art:'0 + 5 = ?',q:'Wie viel ist null plus fünf?',opts:[4,5,6],a:5},
+{art:'5 + 5 = ?',q:'Wie viel ist fünf plus fünf?',opts:[9,10,11],a:10},
+{art:'10 + 5 = ?',q:'Wie viel ist zehn plus fünf?',opts:[14,15,16],a:15},
+{art:'10 + 10 = ?',q:'Wie viel ist zehn plus zehn?',opts:[18,19,20],a:20}]},
+castle:{title:'Subtrahieren',prize:'👑',prizeName:'Krone und Baldachin',items:[
+{art:'5 − 2 = ?',q:'Wie viel ist fünf minus zwei?',opts:[2,3,4],a:3},
+{art:'8 − 3 = ?',q:'Wie viel ist acht minus drei?',opts:[4,5,6],a:5},
+{art:'10 − 4 = ?',q:'Wie viel ist zehn minus vier?',opts:[5,6,7],a:6},
+{art:'9 − 5 = ?',q:'Wie viel ist neun minus fünf?',opts:[3,4,5],a:4}]}
+};
+const taskOrder=['school','shop','beach','mountains','coral','boat','dragon','cloud','castle'];
 const sceneText={tree:'Willkommen in meinem gemütlichen Baumhaus! Hier beginnt unser Abenteuer.',castle:'Das Schloss glitzert in der Sonne. Was für ein prächtiger Ort!',shop:'Im kleinen Laden gibt es viele bunte Dinge zu entdecken.',dragon:'Hier wohnt der kleine Drache Funkel. Er freut sich über Besuch.',school:'Willkommen in der Einhornschule! Heute zählen wir gemeinsam bis zehn.',beach:'Am Strand planschen die Meerjungfrauen im glitzernden Wasser.',cloud:'Hoch oben in den Wolken wohnt Bibi. Hier ist alles ganz flauschig!',boat:'Am Bootshaus wartet Fufu mit seinem kleinen Boot.',coral:'Willkommen im magischen Korallenriff! Zwischen bunten Korallen und schimmernden Fischen gibt es viel zu entdecken.',mountains:'Willkommen in den verschneiten Bergen! Hier glitzert der Schnee und die Luft ist herrlich frisch.'};
 function resize(){const dpr=Math.min(devicePixelRatio||1,2);canvas.width=1920*dpr;canvas.height=1080*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}addEventListener('resize',resize);resize();
 const pony=[];for(let i=0;i<8;i++){const im=new Image();im.src=`assets/glitzerstern_${i}.png`;pony.push(im)}
 const mapArt=new Image();mapArt.src='assets/fantasy_world_map.png';
-const sceneArt={};for(const id of ['tree','castle','shop','dragon','school','beach','cloud','boat']){sceneArt[id]=new Image();sceneArt[id].src=`assets/${id}_interior.jpg`;}
+const sceneArt={};for(const id of ['tree','castle','shop','dragon','school','beach','cloud','boat','coral','mountains']){sceneArt[id]=new Image();sceneArt[id].src=`assets/${id}_interior.jpg`;}
+const npcForPlace={school:'teacher',castle:'princess',beach:'beach',mountains:'mountain',shop:'seller',cloud:'pegasus',dragon:'dragon',boat:'angler',coral:'mermaid'};
+const npcFrames={};for(const id of ['teacher','princess','beach','mountain','seller','pegasus','dragon','angler','mermaid']){npcFrames[id]=Array.from({length:8},(_,i)=>{const im=new Image();im.src=`assets/npc_frames/${id}_${i}.png`;return im;});}
 function rr(x,y,w,h,r,c){ctx.fillStyle=c;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill()}
 function cloud(x,y,s){ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(x,y,36*s,0,Math.PI*2);ctx.arc(x+40*s,y-15*s,45*s,0,Math.PI*2);ctx.arc(x+83*s,y,34*s,0,Math.PI*2);ctx.fill()}
 function building(kind,x,y,s=1){ctx.save();ctx.translate(x,y);ctx.scale(s,s);let wall='#f4d8a2',roof='#c68bc9';if(kind==='school'){wall='#f5dfb6';roof='#a985d3'}if(kind==='castle'){wall='#e9c9ee';roof='#9e83d0'}if(kind==='shop'){wall='#f7d8a9';roof='#e99bbf'}if(kind==='tree'){ctx.fillStyle='#986b4f';ctx.fillRect(-18,-220,36,230);ctx.fillStyle='#70b987';for(let [a,b,r] of [[0,-235,105],[-70,-205,72],[70,-195,75]]){ctx.beginPath();ctx.arc(a,b,r,0,Math.PI*2);ctx.fill()}wall='#e5b68f';roof='#c98eae'}if(kind==='boat'){wall='#b9e1d7';roof='#8babc7'}if(kind==='cloud'){cloud(0,-150,1.1);wall='#fff1fb';roof='#d4b8ef'}if(kind==='beach'){ctx.fillStyle='#f8d99a';ctx.fillRect(-210,-25,420,30);ctx.fillStyle='#65c7dc';ctx.fillRect(-210,5,420,28);ctx.restore();return}if(kind==='dragon'){ctx.fillStyle='#6b805c';ctx.beginPath();ctx.moveTo(-160,0);ctx.lineTo(-80,-170);ctx.lineTo(0,-220);ctx.lineTo(160,0);ctx.closePath();ctx.fill();ctx.fillStyle='#293e4d';ctx.beginPath();ctx.ellipse(0,-10,72,48,0,Math.PI,0);ctx.fill();ctx.restore();return}ctx.fillStyle=wall;ctx.fillRect(-115,-145,230,145);ctx.fillStyle=roof;ctx.beginPath();ctx.moveTo(-140,-145);ctx.lineTo(0,-245);ctx.lineTo(140,-145);ctx.closePath();ctx.fill();ctx.fillStyle='#8c6b7b';ctx.fillRect(-25,-85,50,85);ctx.fillStyle='#a7dcef';for(let xw of [-75,75]){ctx.fillRect(xw-23,-105,46,42);ctx.strokeStyle='#fff';ctx.lineWidth=5;ctx.strokeRect(xw-23,-105,46,42)}ctx.restore()}
@@ -35,36 +84,212 @@ function background(){
  else{let g=ctx.createLinearGradient(0,0,0,1080);g.addColorStop(0,'#bde9fb');g.addColorStop(.62,'#fff5df');g.addColorStop(.63,'#f5d9ec');g.addColorStop(1,'#e8c9ef');ctx.fillStyle=g;ctx.fillRect(0,0,1920,1080)}
 }
 
+// Nebenfiguren nutzen dieselbe Animationsstruktur wie Glitzerstern: 4 Idle- und 4 Lauf-Frames.
+function drawNpc(){
+ const id=npcForPlace[place],frames=id&&npcFrames[id];
+ if(!frames)return;
+ const walking=!['beach','teacher','princess','mountain','seller','pegasus','dragon','angler','mermaid'].includes(id)&&walkTo!==null&&performance.now()<walkEnd;
+ const frame=(id==='teacher'||id==='beach'||id==='princess'||id==='mountain'||id==='seller'||id==='pegasus'||id==='dragon'||id==='angler'||id==='mermaid')?Math.floor(performance.now()/650)%4:(walking?4+Math.floor(performance.now()/110)%4:Math.floor(performance.now()/500)%4);
+ const im=frames[frame]||frames[0];
+ if(!im||!im.complete||!im.naturalWidth)return;
+ const h=(id==='dragon')?295:((id==='angler')?242:((id==='teacher'||id==='mountain'||id==='seller'||id==='pegasus')?245:(id==='princess'?245:(id==='beach'?225:220)))),w=h*im.naturalWidth/im.naturalHeight;
+ const right=1300,baseY=780;
+ ctx.drawImage(im,right-w,baseY-h,w,h);
+}
+
 function drawMap(){
  // Hochwertige, magische Weltkarte als zusammenhängende Illustration.
- if(mapArt.complete&&mapArt.naturalWidth){const zoom=1.18,w=1920*zoom,h=1080*zoom;ctx.drawImage(mapArt,(1920-w)/2,(1080-h)/2,w,h)}
+ if(mapArt.complete&&mapArt.naturalWidth){const zoom=1.0,w=1920*zoom,h=1080*zoom;ctx.drawImage(mapArt,(1920-w)/2,(1080-h)/2,w,h)}
  else{let g=ctx.createLinearGradient(0,0,0,1080);g.addColorStop(0,'#8bd5f2');g.addColorStop(1,'#c7e9a8');ctx.fillStyle=g;ctx.fillRect(0,0,1920,1080)}
  // Dezente magische Lichtpunkte über der Karte.
  const t=performance.now()/1000;
  for(let i=0;i<24;i++){let x=(i*293+80)%1920,y=(i*181+65)%1080;let a=.25+.25*(.5+.5*Math.sin(t*1.6+i));ctx.fillStyle=`rgba(255,255,220,${a})`;ctx.beginPath();ctx.arc(x,y,2.2+(i%3),0,Math.PI*2);ctx.fill()}
 }
-function drawPony(){let f=0;if(walkTo!==null&&performance.now()<walkEnd)f=4+Math.floor(performance.now()/110)%4;else f=[0,1,2,3][Math.floor(performance.now()/500)%4];let im=pony[f]||pony[0];let baseY=screen==='map'?610:710;if(im&&im.complete&&im.naturalWidth){let w=245,h=245;ctx.drawImage(im,ponyX-w/2,baseY-h,w,h)}else{ctx.font='150px sans-serif';ctx.fillText('🦄',ponyX-90,baseY)}}
+// Sanfte, schwebende Lichtpartikel für eine märchenhafte Zelda-artige Atmosphäre.
+const airMotes=Array.from({length:336},(_,i)=>({
+ x:(i*467+83)%1920, y:(i*283+47)%1080,
+ size:1.2+(i%4)*0.65, speed:8+(i%7)*2.1,
+ drift:9+(i%5)*3, phase:i*1.73, glow:i%3===0
+}));
+function drawAirParticles(ts){
+ const t=ts/1000;
+ for(const m of airMotes){
+  const x=(m.x+Math.sin(t*.42+m.phase)*m.drift+1920)%1920;
+  const y=(m.y+t*m.speed)%(1080);
+  const pulse=.35+.35*(.5+.5*Math.sin(t*1.7+m.phase));
+  ctx.save();ctx.globalAlpha=pulse;
+  if(m.glow){
+   const r=m.size*5;
+   const g=ctx.createRadialGradient(x,y,0,x,y,r);
+   g.addColorStop(0,'rgba(255,250,205,.85)');g.addColorStop(.35,'rgba(255,238,160,.28)');g.addColorStop(1,'rgba(255,238,160,0)');
+   ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();
+  }
+  ctx.fillStyle=m.glow?'#fff5bd':'#e7fff5';ctx.beginPath();ctx.arc(x,y,m.size,0,Math.PI*2);ctx.fill();
+  if(m.glow&&m.size>2.3){ctx.strokeStyle='rgba(255,255,225,.65)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x-4,y);ctx.lineTo(x+4,y);ctx.moveTo(x,y-4);ctx.lineTo(x,y+4);ctx.stroke()}
+  ctx.restore();
+ }
+}
+const furnitureArt={};
+['school_desk','shop_bookshelf','beach_aquarium','mountains_fireplace','coral_shell','boat_rockingchair','dragon_chest','cloud_bed','castle_canopy'].forEach(id=>{
+ const im=new Image();im.src=`assets/furn_${id}.png`;furnitureArt[id]=im;
+});
+function drawTreeRewards(){
+ if(place!=='tree'||screen!=='scene')return;
+ // Möbel stehen an den Wänden bzw. auf dem Boden und lassen die Fensterfläche frei.
+ // Reihenfolge: Wanddeko und hohe Möbel zuerst, danach Bodenmöbel.
+ const items=[
+  // Muscheldekoration etwas tiefer an der linken Wand
+  ['coral','coral_shell',390,370,180,145],
+  // Bücherregal bleibt an der rechten Seitenwand
+  ['shop','shop_bookshelf',1570,535,245,275],
+  // Aquarium links vor dem Fenster; Höhe und Größe bleiben unverändert
+  ['beach','beach_aquarium',760,525,225,205],
+  // Kamin weiter nach unten auf den Boden gesetzt
+  ['mountains','mountains_fireplace',75,555,275,260],
+  // Bett und Baldachin als Gruppe etwas weiter nach rechts
+  ['castle','castle_canopy',1210,415,285,175],
+  ['cloud','cloud_bed',1160,555,370,225],
+  // Schaukelstuhl links vor dem Fenster; Höhe bleibt unverändert
+  ['boat','boat_rockingchair',1005,570,205,185],
+  // Arbeitsbereich links vorne
+  ['school','school_desk',355,555,270,205],
+  // Schatztruhe bleibt exakt an ihrer bisherigen Position
+  ['dragon','dragon_chest',650,635,195,150]
+ ];
+  for(const [id,key,x,y,w,h] of items){
+  if(!rewarded[id])continue;
+  const im=furnitureArt[key];
+  if(im&&im.complete&&im.naturalWidth){
+   ctx.save();ctx.shadowColor='rgba(72,42,80,.18)';ctx.shadowBlur=10;ctx.shadowOffsetY=5;
+   ctx.drawImage(im,x,y,w,h);ctx.restore();
+  }
+ }
+}
+
+function drawPony(){let f=0;if(walkTo!==null&&performance.now()<walkEnd)f=4+Math.floor(performance.now()/110)%4;else f=[0,1,2,3][Math.floor(performance.now()/500)%4];let im=pony[f]||pony[0];let baseY=screen==='map'?610:780;if(im&&im.complete&&im.naturalWidth){let w=245,h=245;ctx.drawImage(im,ponyX-w/2,baseY-h,w,h)}else{ctx.font='150px sans-serif';ctx.fillText('🦄',ponyX-90,baseY)}}
 function startWalk(target,duration,action){walkFrom=ponyX;walkTo=target;walkStart=performance.now();walkEnd=walkStart+duration;walkAction=action||null}
-function animate(ts){last=ts;if(walkTo!==null){let progress=Math.max(0,Math.min(1,(ts-walkStart)/(walkEnd-walkStart)));let eased=progress<.5?2*progress*progress:1-Math.pow(-2*progress+2,2)/2;ponyX=walkFrom+(walkTo-walkFrom)*eased;if(progress>=1){ponyX=walkTo;walkTo=null;let action=walkAction;walkAction=null;if(action)action()}}ctx.clearRect(0,0,1920,1080);if(screen==='map'){drawMap();drawPony()}else{background();drawPony()}requestAnimationFrame(animate)}requestAnimationFrame(animate);
-function say(text){$('story').textContent=text;if('speechSynthesis'in window){speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text);u.lang='de-DE';u.rate=.9;u.pitch=1.1;speechSynthesis.speak(u)}}
+// Festliche Feuerwerk- und Konfetti-Animation nach jedem erfolgreich abgeschlossenen Ort.
+let celebrationUntil=0,celebrationParticles=[];
+function startCelebration(){
+ const now=performance.now();celebrationUntil=now+4300;celebrationParticles=[];
+ const colors=['#ffdf67','#ff7bb5','#8ee8ff','#b99aff','#9de58b','#fff5dc'];
+ // Drei farbige Feuerwerks-Bursts im oberen Bildbereich.
+ [[390,260],[960,190],[1510,275]].forEach(([cx,cy],burst)=>{
+  for(let i=0;i<34;i++){
+   const a=(Math.PI*2*i)/34+(burst*.22),speed=2.2+(i%6)*.55;
+   celebrationParticles.push({kind:'spark',x:cx,y:cy,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,life:1,color:colors[(i+burst)%colors.length],size:3+(i%3)});
+  }
+ });
+ // Fallendes Konfetti über die gesamte Bühne.
+ for(let i=0;i<115;i++){
+  celebrationParticles.push({kind:'confetti',x:Math.random()*1920,y:-Math.random()*480-10,vx:(Math.random()-.5)*2.8,vy:2+Math.random()*3.5,life:1,color:colors[i%colors.length],size:5+Math.random()*6,rot:Math.random()*Math.PI,spin:(Math.random()-.5)*.16});
+ }
+}
+function drawCelebration(ts){
+ if(ts>=celebrationUntil){celebrationParticles=[];return}
+ const remaining=Math.max(0,(celebrationUntil-ts)/4300);
+ ctx.save();
+ for(const p of celebrationParticles){
+  if(p.kind==='spark'){
+   p.x+=p.vx;p.y+=p.vy;p.vy+=.035;p.vx*=.985;p.vy*=.985;p.life*=.982;
+   if(p.life<.05)continue;
+   ctx.globalAlpha=Math.min(1,p.life*1.7);ctx.fillStyle=p.color;ctx.shadowColor=p.color;ctx.shadowBlur=12;
+   ctx.beginPath();ctx.arc(p.x,p.y,p.size*p.life,0,Math.PI*2);ctx.fill();
+  }else{
+   p.x+=p.vx+Math.sin(ts/180+p.rot)*.7;p.y+=p.vy;p.rot+=p.spin;
+   if(p.y>1120){p.y=-20;p.x=Math.random()*1920}
+   ctx.globalAlpha=.95;ctx.translate(p.x,p.y);ctx.rotate(p.rot);ctx.fillStyle=p.color;
+   ctx.fillRect(-p.size/2,-p.size/3,p.size,p.size*.65);ctx.setTransform(1,0,0,1,0,0);
+  }
+ }
+ ctx.restore();
+}
+function animate(ts){last=ts;if(walkTo!==null){let progress=Math.max(0,Math.min(1,(ts-walkStart)/(walkEnd-walkStart)));let eased=progress<.5?2*progress*progress:1-Math.pow(-2*progress+2,2)/2;ponyX=walkFrom+(walkTo-walkFrom)*eased;if(progress>=1){ponyX=walkTo;walkTo=null;let action=walkAction;walkAction=null;if(action)action()}}ctx.clearRect(0,0,1920,1080);if(screen==='map'){drawMap();drawAirParticles(ts);drawPony()}else{background();drawAirParticles(ts);drawTreeRewards();drawNpc();drawPony();drawCelebration(ts)}requestAnimationFrame(animate)}requestAnimationFrame(animate);
+function chooseGermanVoice(){
+ if(!('speechSynthesis'in window))return null;
+ const voices=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith('de'));
+ if(!voices.length)return null;
+ // Prefer a warm-sounding German voice where the device exposes a recognizable name.
+ const preferred=voices.find(v=>/katja|hed(d)?a|anna|petra|vicki|female|google deutsch/i.test(v.name));
+ return preferred||voices.find(v=>/de-de/i.test(v.lang))||voices[0];
+}
+function speakPlayfully(text){
+ if(!('speechSynthesis'in window))return;
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(text);
+ u.lang='de-DE';
+ u.rate=0.98;
+ u.pitch=1.28;
+ u.volume=1;
+ const voice=chooseGermanVoice();
+ if(voice)u.voice=voice;
+ speechSynthesis.speak(u);
+}
+function say(text){$('story').textContent=text;speakPlayfully(text)}
 function setTask(text){$('task').textContent=text}
 function buttons(items){$('answers').innerHTML='';items.forEach(item=>{let b=document.createElement('button');b.className='action'+(item.alt?' alt':'');b.textContent=item.label;b.onclick=item.run;$('answers').appendChild(b)})}
 function showFeedback(text,wrong=false){$('feedback').textContent=text;$('feedback').classList.toggle('wrong',wrong)}
 function toast(text){$('toast').textContent=text;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',1900)}
 function showMap(){screen='map';ponyX=-150;walkTo=null;$('sceneExit').classList.add('hidden');$('panel').classList.add('hidden');$('mapLayer').classList.remove('hidden');$('mapLayer').innerHTML='';places.forEach(p=>{let b=document.createElement('button');b.className='map-place';b.style.left=p.x+'%';b.style.top=p.y+'%';b.innerHTML=`<span class="emoji">${p.emoji}</span><span>${p.name}</span>`;b.onclick=()=>travel(p.id);$('mapLayer').appendChild(b)});say('Wohin möchtest du reisen?');setTask('🗺️ 🌈 ✨');startWalk(960,850)}
-function travel(id){let p=places.find(x=>x.id===id);if(!p||screen!=='map'||walkTo!==null)return;startWalk(2050,650,()=>{place=id;screen='scene';$('sceneExit').classList.remove('hidden');$('mapLayer').classList.add('hidden');$('panel').classList.remove('hidden');ponyX=-150;showLocation(id);startWalk(960,850)})}
-function showLocation(id){setTask(places.find(p=>p.id===id).emoji);showFeedback('');if(id==='school'){say(sceneText.school);buttons([{label:'Aufgaben starten',run:startTasks},{label:'Hier umsehen',alt:true,run:()=>say('Schau dich im Klassenzimmer um!') }]);return}if(id==='dragon'){setTask('🐉 🌿 ⭐');say('Oh nein! Der kleine Drache Funkel steckt zwischen den Ästen fest. Wie viele Zaubersterne brauchen wir, um ihm zu helfen?');buttons([4,5,6,7].map(v=>({label:String(v),alt:true,run:()=>dragonAnswer(v)})));return}say(sceneText[id]);buttons([{label:'Hier umsehen',run:()=>{say('Schau dich in Ruhe um! Über die Weltkarte kannst du jederzeit weiterreisen.');buttons([{label:'Weiter',run:exitScene}])}}])}
-function startTasks(){place='school';screen='scene';taskIndex=0;showQuestion()}
-function showQuestion(){place='school';$('sceneExit').classList.remove('hidden');let [symbol,word]=tasks[taskIndex],n=taskIndex+1;setTask(Array(n).fill(symbol).join(' '));say(`Wie viele ${word} siehst du?`);showFeedback(`Aufgabe ${n} von 10`);let first=Math.max(1,Math.min(7,n-2));let opts=[first,first+1,first+2,first+3];buttons(opts.map(v=>({label:String(v),alt:true,run:()=>answer(v,n)})))}
-function answer(v,n){if(v===n){stars++;localStorage.setItem('eg_stars',stars);$('stars').textContent=stars;showFeedback('✨ Richtig gezählt! Toll gemacht!');toast('✨ Richtig!');if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance('Juhu! Das ist richtig! Du hast toll gezählt!');u.lang='de-DE';speechSynthesis.speak(u)}setTimeout(()=>{taskIndex++;if(taskIndex<10)showQuestion();else finishSchool()},950)}else{showFeedback('Fast! Zähle noch einmal ganz in Ruhe.',true);say('Fast! Zähle noch einmal ganz in Ruhe.')}}
-function finishSchool(){setTask('🎓 ⭐ 🦄');say('Du hast alle zehn Aufgaben geschafft! Das war wunderbar. Auf dem Heimweg wartet noch eine Überraschung.');buttons([{label:'Weiter üben',run:()=>{taskIndex=0;showQuestion()}},{label:'Zur Weltkarte',alt:true,run:exitScene}])}
-function dragonAnswer(v){if(v===4){setTask('🐉 💖 ✨');showFeedback('Der Drache ist frei!');say('Juhu! Funkel ist frei. Danke, dass du geholfen hast!');buttons([{label:'Zur Weltkarte',run:exitScene},{label:'Nach Hause',run:()=>{place='tree';screen='scene';ponyX=960;setTask('🌙 🏡');say('Der Himmel wird dunkel. Glitzerstern kuschelt sich in sein Bett. Gute Nacht!');buttons([{label:'Abenteuer neu starten',run:restart}])}}])}else{showFeedback('Fast! Zähle noch einmal ganz in Ruhe.',true);say('Fast! Zähle noch einmal ganz in Ruhe.')}}
-function restart(){if('speechSynthesis'in window)speechSynthesis.cancel();$('sceneExit').classList.remove('hidden');stars=0;localStorage.setItem('eg_stars','0');$('stars').textContent='0';taskIndex=0;place='tree';screen='scene';ponyX=960;walkTo=null;walkAction=null;$('mapLayer').classList.add('hidden');$('panel').classList.remove('hidden');setTask('✨ 🦄 🏡');say('Guten Morgen! Ich bin Glitzerstern. Heute wartet ein ganz besonderes Abenteuer auf mich. Kommst du mit?');buttons([{label:"Los geht's!",run:exitScene},{label:'Noch ein bisschen schlafen',alt:true,run:()=>{say('Dann kuschele ich mich noch einmal ins Bett. Bis gleich!');buttons([{label:'Aufwachen',run:exitScene}])}}])}
-$('start').onclick=()=>{say('Wie schön! Wir starten unser Abenteuer im Baumhaus. Wenn du bereit bist, kannst du über den Ausgang die Weltkarte besuchen.');buttons([{label:'Zur Weltkarte',run:exitScene},{label:'Im Baumhaus bleiben',alt:true,run:()=>showLocation('tree')}])};$('restart').onclick=restart;$('sceneExit').onclick=exitScene;
+function travel(id){let p=places.find(x=>x.id===id);if(!p||screen!=='map'||walkTo!==null)return;startWalk(2050,650,()=>{place=id;screen='scene';$('sceneExit').classList.remove('hidden');$('mapLayer').classList.add('hidden');$('panel').classList.remove('hidden');ponyX=-150;showLocation(id);startWalk(id==='tree'?700:960,850)})}
+function showLocation(id){
+ setTask(places.find(p=>p.id===id).emoji);showFeedback('');
+ if(id==='tree'){showTreehouse();return}
+ if(taskSets[id]){say(sceneText[id]);buttons([{label:'Aufgaben starten',run:()=>startPlaceTasks(id)},{label:'Hier umsehen',alt:true,run:()=>say('Schau dich in Ruhe um! Wenn du bereit bist, können wir die Aufgaben lösen.')}]);return}
+ say(sceneText[id]||'Schön, dass du da bist!');buttons([{label:'Hier umsehen',run:()=>say('Schau dich in Ruhe um! Über die Weltkarte kannst du jederzeit weiterreisen.')}]);
+}
+function showTreehouse(){
+ ponyX=700;
+ const earned=taskOrder.filter(id=>rewarded[id]).map(id=>taskSets[id].prize);
+ setTask(earned.length?earned.join('   '):'🏡 ✨');
+ say(earned.length?`Willkommen zu Hause! Du hast schon ${earned.length} von 9 Möbelstücken freigeschaltet. Schau, wie gemütlich unser Baumhaus wird!`:'Willkommen in deinem neuen Baumhaus! Du bist gerade erst eingezogen. Noch ist es ganz leer. Hilfst du mir, es gemütlich einzurichten? Für jeden Ort, an dem wir vier Aufgaben lösen, bekommen wir ein neues Möbelstück!');
+ showFeedback(earned.length?`${earned.length} von 9 Möbelstücken freigeschaltet`:'Das Baumhaus ist noch ganz leer');
+ buttons([{label:'Zur Weltkarte',run:exitScene},{label:'Möbel ansehen',alt:true,run:()=>{setTask(earned.length?earned.join('   '):'🏡');say(earned.length?'Diese Möbelstücke haben wir schon freigeschaltet. Für jeden weiteren Ort wartet eine neue Einrichtung!':'Noch ist das Baumhaus leer. Besuche die Orte und löse dort jeweils vier Aufgaben, damit wir es einrichten können!')}}]);
+}
+function startPlaceTasks(id){taskPlace=id;taskIndex=0;showQuestion()}
+function showQuestion(){
+ const set=taskSets[taskPlace];if(!set)return;
+ const item=set.items[taskIndex];$('sceneExit').classList.remove('hidden');
+ setTask(item.art);say(item.q);
+ showFeedback(`Aufgabe ${taskIndex+1} von 4 · ${set.title}`);
+ const shuffled=[...item.opts];for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}buttons(shuffled.map(v=>({label:String(v),alt:true,run:()=>answer(v)})));
+}
+function answer(v){
+ const item=taskSets[taskPlace].items[taskIndex];
+ if(v===item.a){
+  stars++;localStorage.setItem('eg_stars',stars);$('stars').textContent=stars;
+  const praise=['Richtig','Gut gemacht','Super','Perfekt'][taskIndex];
+  showFeedback(`✨ ${praise}!`);toast(`✨ ${praise}!`);
+  speakPlayfully(praise);
+  setTimeout(()=>{taskIndex++;if(taskIndex<4)showQuestion();else finishPlace()},850);
+ }else{
+  showFeedback('Fast! Versuche es noch einmal.',true);
+  say('Fast! Schau dir die Aufgabe noch einmal an und versuche es erneut.');
+ }
+}
+function finishPlace(){
+ startCelebration();playSuccessMelody();
+ const set=taskSets[taskPlace];
+ rewarded[taskPlace]=true;localStorage.setItem('eg_rewards',JSON.stringify(rewarded));
+ setTask(`${set.prize} ⭐ ✨`);say(`Wunderbar! Du hast alle vier Aufgaben geschafft! Jetzt bekommen wir ein neues Möbelstück: ${set.prizeName}. Wir bringen es ins Baumhaus!`);
+ showFeedback('Neues Möbelstück freigeschaltet!');
+ buttons([{label:'Zum Baumhaus',run:()=>{place='tree';screen='scene';ponyX=700;walkTo=null;$('mapLayer').classList.add('hidden');$('panel').classList.remove('hidden');showTreehouse()}},{label:'Zur Weltkarte',alt:true,run:exitScene}]);
+}
+function restart(){if('speechSynthesis'in window)speechSynthesis.cancel();$('sceneExit').classList.remove('hidden');stars=0;localStorage.setItem('eg_stars','0');$('stars').textContent='0';taskIndex=0;place='tree';screen='scene';ponyX=700;walkTo=null;walkAction=null;$('mapLayer').classList.add('hidden');$('panel').classList.remove('hidden');setTask('✨ 🦄 🏡');say('Guten Morgen! Ich bin gerade in mein neues Baumhaus eingezogen. Es ist noch ganz leer. Hilfst du mir, es einzurichten?');buttons([{label:"Los geht's!",run:exitScene}])}
+$('start').onclick=()=>{say('Wie schön! Wir starten unser Abenteuer im Baumhaus. Wenn du bereit bist, kannst du über den Ausgang die Weltkarte besuchen.');buttons([{label:'Zur Weltkarte',run:exitScene},{label:'Baumhaus ansehen',alt:true,run:()=>showLocation('tree')}])};$('restart').onclick=restart;$('sceneExit').onclick=exitScene;
 function exitScene(){if(screen!=='scene'||walkTo!==null)return;startWalk(2050,650,showMap)}
-function musicToggle(){musicOn=!musicOn;$('music').textContent=musicOn?'♫ Musik aus':'♫ Musik an';$('music').setAttribute('aria-pressed',String(musicOn));if(!audio){let A=window.AudioContext||window.webkitAudioContext;if(A)audio=new A()}if(audio&&musicOn&&audio.state==='suspended')audio.resume();if(audio&&musicOn){let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=523.25;g.gain.value=.018;o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.22)}}$('music').onclick=musicToggle;
+let musicTimer=null,musicStep=0;
+function ensureAudio(){if(!audio){const A=window.AudioContext||window.webkitAudioContext;if(A)audio=new A()}if(audio&&audio.state==='suspended')audio.resume();return audio}
+function playTone(freq,when,duration,volume=.055,type='sine'){
+ if(!audio)return;const o=audio.createOscillator(),g=audio.createGain();o.type=type;o.frequency.setValueAtTime(freq,when);g.gain.setValueAtTime(.0001,when);g.gain.exponentialRampToValueAtTime(volume,when+.035);g.gain.exponentialRampToValueAtTime(.0001,when+duration);o.connect(g);g.connect(audio.destination);o.start(when);o.stop(when+duration+.03)
+}
+const musicNotes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5,880,783.99,659.25,587.33];
+function startMusic(){ensureAudio();if(!audio||musicTimer)return;musicStep=0;const tick=()=>{if(!musicOn||!audio)return;const now=audio.currentTime;playTone(musicNotes[musicStep%musicNotes.length],now,.38,.045,'sine');if(musicStep%4===0)playTone(musicNotes[musicStep%musicNotes.length]/2,now,.42,.018,'triangle');musicStep++};tick();musicTimer=setInterval(tick,430)}
+function stopMusic(){if(musicTimer){clearInterval(musicTimer);musicTimer=null}}
+function playSuccessMelody(){ensureAudio();if(!audio)return;const now=audio.currentTime+.04;[523.25,659.25,783.99,1046.5,1318.51].forEach((n,i)=>playTone(n,now+i*.19,.34,.075,'sine'));}
+function musicToggle(){musicOn=!musicOn;$('music').textContent=musicOn?'♫ Musik aus':'♫ Musik an';$('music').setAttribute('aria-pressed',String(musicOn));if(musicOn)startMusic();else stopMusic()}$('music').onclick=musicToggle;
 // Entwicklerbereich: fünfmal auf die Versionsanzeige im Eck tippen.
-const badge=document.querySelector('.counter');badge.addEventListener('click',()=>{devTap++;if(devTap>=5){$('dev').classList.toggle('open');devTap=0}});$('dev').addEventListener('click',e=>{let v=e.target.dataset.dev;if(v==='map'){screen='scene';exitScene()}if(v==='tree'){place='tree';screen='scene';ponyX=960;walkTo=null;$('panel').classList.remove('hidden');$('mapLayer').classList.add('hidden');showLocation('tree')}if(v==='school'){screen='map';ponyX=960;showMap();}if(v==='reset')restart()});
+const badge=document.querySelector('.counter');badge.addEventListener('click',()=>{devTap++;if(devTap>=5){$('dev').classList.toggle('open');devTap=0}});$('dev').addEventListener('click',e=>{let v=e.target.dataset.dev;if(v==='map'){screen='scene';exitScene()}if(v==='tree'){place='tree';screen='scene';ponyX=700;walkTo=null;$('panel').classList.remove('hidden');$('mapLayer').classList.add('hidden');showLocation('tree')}if(v==='school'){screen='map';ponyX=960;showMap();}if(v==='reset')restart()});
 restart();
 })();
 </script></main></body></html>
